@@ -175,8 +175,6 @@ class Segment(BaseEstimator, XyTransformerMixin):
         y : None
             There is no need of a target in a transformer, yet the pipeline API requires
             this parameter.
-        shuffle : bool
-            Shuffles data after transformation
 
         Returns
         -------
